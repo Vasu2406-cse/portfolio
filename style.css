@@ -1,0 +1,95 @@
+:root {
+  --bg: #0f172a;
+  --text: #ffffff;
+  --card: #1e293b;
+  --accent: #38bdf8;
+}
+
+.light {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card: #e2e8f0;
+  --accent: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+/* NAV */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: var(--card);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  margin: 0 8px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero span {
+  color: var(--accent);
+}
+
+/* BUTTON */
+button {
+  padding: 10px 18px;
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.grid div {
+  background: var(--card);
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  margin: 15px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: var(--card);
+}
